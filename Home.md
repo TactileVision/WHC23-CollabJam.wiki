@@ -1,7 +1,6 @@
 # CollabJam: Collaborative Rapid-Prototyping of Vibrotactile Patterns for Multi-Actuator Interfaces
 
-
-![gui_blank](https://github.com/TactileVision/WHC23-CollabJam/assets/3382491/20d298e3-4a45-42d3-a95b-0a3076847a1c)
+![gui_blank](https://github.com/TactileVision/WHC23-CollabJam/assets/3382491/c6adfd7e-ef3c-419c-8719-17c612217cca)
 
 
 ## Welcome to the WHC23-CollabJam wiki!
