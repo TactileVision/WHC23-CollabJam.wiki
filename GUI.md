@@ -13,7 +13,8 @@ Note, the maximum length of a pattern is set to 20 seconds.
 Below the time profile, you see all connected input devices and their assigned mappings.
 If no game controller is connected via Bluetooth, you will only see the keyboard mapping.
 
-![gui](https://github.com/TactileVision/WHC23-CollabJam/assets/3382491/f171bc4c-ad52-4d31-8313-a0bbc7284088)
+![gui](https://github.com/TactileVision/WHC23-CollabJam/assets/3382491/c312cd67-232d-4969-a45b-e7ce43c86977)
+
 
 
 ## Rooms
@@ -21,7 +22,7 @@ If no game controller is connected via Bluetooth, you will only see the keyboard
 In the top-left, you can see the name of the room that you joined.
 Click *LOG OUT* to switch to another room (or create a new one).
 
-![gui_rooms](https://github.com/TactileVision/WHC23-CollabJam/assets/3382491/a6f1f6de-e7e1-40e1-bf55-0174ab639953)
+![room](https://github.com/TactileVision/WHC23-CollabJam/assets/3382491/f45bd529-1150-4016-b8be-bfae73b7a545)
 
 
 ## Tactile Displays
@@ -29,4 +30,5 @@ Click *LOG OUT* to switch to another room (or create a new one).
 Click *TACTILE DISPLAYS* to manage CollabJam devices.
 Start scanning for available devices and select the one you want to connect to.
 
-![gui_devices](https://github.com/TactileVision/WHC23-CollabJam/assets/3382491/25c00ffd-1843-4e03-bb67-1e799209fd4e)
+
+![tactile_display](https://github.com/TactileVision/WHC23-CollabJam/assets/3382491/bb3e545d-ff83-486b-9111-f9abddf80687)
